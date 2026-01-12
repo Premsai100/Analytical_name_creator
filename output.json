@@ -1,0 +1,2745 @@
+{
+  "page_context": {
+    "url": "https://www.abbvie.com/patients/products.html",
+    "title": "Products | AbbVie",
+    "total_elements": 485
+  },
+  "interactions": [
+    {
+      "analytical_name": "NAVIGATION.Menu.WhoWeAre.Click",
+      "position": {"x": 273, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Who We Are",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.Science.Click",
+      "position": {"x": 403, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Science",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.Patients.Click",
+      "position": {"x": 497, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Patients",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.JoinUs.Click",
+      "position": {"x": 597, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Join Us",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.Sustainability.Click",
+      "position": {"x": 688, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Sustainability",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.WhoWeAre.More.Click",
+      "position": {"x": 957, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "MORE",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.WhoWeAre.Global.Click",
+      "position": {"x": 1059, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "GLOBAL",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.Menu.WhoWeAre.SearchAbbVieCom.Click",
+      "position": {"x": 1175, "y": 0},
+      "type": "button",
+      "href": "",
+      "text": "Search AbbVie.com",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_1",
+      "position": {"x": 1160, "y": 1972},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_2",
+      "position": {"x": 1160, "y": 2212},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_3",
+      "position": {"x": 1160, "y": 2476},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_4",
+      "position": {"x": 1160, "y": 2824},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_5",
+      "position": {"x": 1160, "y": 3136},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_6",
+      "position": {"x": 1160, "y": 3448},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_7",
+      "position": {"x": 1160, "y": 3844},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_8",
+      "position": {"x": 1160, "y": 4216},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_9",
+      "position": {"x": 1160, "y": 4552},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_10",
+      "position": {"x": 1160, "y": 4852},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_11",
+      "position": {"x": 1160, "y": 5116},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_12",
+      "position": {"x": 1160, "y": 5428},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_13",
+      "position": {"x": 1160, "y": 5776},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_14",
+      "position": {"x": 1160, "y": 6136},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_15",
+      "position": {"x": 1160, "y": 6436},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_16",
+      "position": {"x": 1160, "y": 6700},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_17",
+      "position": {"x": 1160, "y": 6964},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_18",
+      "position": {"x": 1160, "y": 7204},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_19",
+      "position": {"x": 1160, "y": 7468},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_20",
+      "position": {"x": 1160, "y": 7732},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_21",
+      "position": {"x": 1160, "y": 8044},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_22",
+      "position": {"x": 1160, "y": 8404},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_23",
+      "position": {"x": 1160, "y": 8764},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_24",
+      "position": {"x": 1160, "y": 9076},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_25",
+      "position": {"x": 1160, "y": 9316},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_26",
+      "position": {"x": 1160, "y": 9592},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_27",
+      "position": {"x": 1160, "y": 9832},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_28",
+      "position": {"x": 1160, "y": 10096},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_29",
+      "position": {"x": 1160, "y": 10360},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_30",
+      "position": {"x": 1160, "y": 10624},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_31",
+      "position": {"x": 1160, "y": 10888},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_32",
+      "position": {"x": 1160, "y": 11224},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_33",
+      "position": {"x": 1160, "y": 11500},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_34",
+      "position": {"x": 1160, "y": 11737},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_35",
+      "position": {"x": 1160, "y": 11974},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_36",
+      "position": {"x": 1160, "y": 12214},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_37",
+      "position": {"x": 1160, "y": 12454},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_38",
+      "position": {"x": 1160, "y": 12690},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_39",
+      "position": {"x": 1160, "y": 12927},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_40",
+      "position": {"x": 1160, "y": 13167},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_41",
+      "position": {"x": 1160, "y": 13431},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_42",
+      "position": {"x": 1160, "y": 13731},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_43",
+      "position": {"x": 1160, "y": 14067},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_44",
+      "position": {"x": 1160, "y": 14331},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_45",
+      "position": {"x": 1160, "y": 14595},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_46",
+      "position": {"x": 1160, "y": 14883},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_47",
+      "position": {"x": 1160, "y": 15147},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_48",
+      "position": {"x": 1160, "y": 15411},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_49",
+      "position": {"x": 1160, "y": 15675},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_50",
+      "position": {"x": 1160, "y": 15999},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_51",
+      "position": {"x": 1160, "y": 16239},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_52",
+      "position": {"x": 1160, "y": 16563},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_53",
+      "position": {"x": 1160, "y": 16851},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_54",
+      "position": {"x": 1160, "y": 17139},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_55",
+      "position": {"x": 1160, "y": 17463},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_56",
+      "position": {"x": 1160, "y": 17823},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_57",
+      "position": {"x": 1160, "y": 18063},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_58",
+      "position": {"x": 1160, "y": 18303},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_59",
+      "position": {"x": 1160, "y": 18567},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_60",
+      "position": {"x": 1160, "y": 18805},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_61",
+      "position": {"x": 1160, "y": 19075},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_62",
+      "position": {"x": 1160, "y": 19314},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_63",
+      "position": {"x": 1160, "y": 19584},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_64",
+      "position": {"x": 1160, "y": 19854},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_65",
+      "position": {"x": 1160, "y": 20124},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_66",
+      "position": {"x": 1160, "y": 20394},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_67",
+      "position": {"x": 1160, "y": 20658},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_68",
+      "position": {"x": 1160, "y": 20898},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_69",
+      "position": {"x": 1160, "y": 21168},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_70",
+      "position": {"x": 1160, "y": 21408},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_71",
+      "position": {"x": 1160, "y": 21696},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_72",
+      "position": {"x": 1160, "y": 21960},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_73",
+      "position": {"x": 1160, "y": 22272},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_74",
+      "position": {"x": 1160, "y": 22512},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_75",
+      "position": {"x": 1160, "y": 22968},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_76",
+      "position": {"x": 1160, "y": 23256},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_77",
+      "position": {"x": 1160, "y": 23616},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_78",
+      "position": {"x": 1160, "y": 23976},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_79",
+      "position": {"x": 1160, "y": 24336},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_80",
+      "position": {"x": 1160, "y": 24576},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_81",
+      "position": {"x": 1160, "y": 24840},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_82",
+      "position": {"x": 1160, "y": 25140},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_83",
+      "position": {"x": 1160, "y": 25380},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_84",
+      "position": {"x": 1160, "y": 25668},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_85",
+      "position": {"x": 1160, "y": 26088},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_86",
+      "position": {"x": 1160, "y": 26508},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_87",
+      "position": {"x": 1160, "y": 26904},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_88",
+      "position": {"x": 1160, "y": 27348},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_89",
+      "position": {"x": 1160, "y": 27780},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_90",
+      "position": {"x": 1160, "y": 28140},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_91",
+      "position": {"x": 1160, "y": 28464},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_92",
+      "position": {"x": 1160, "y": 28704},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_93",
+      "position": {"x": 1160, "y": 28992},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_94",
+      "position": {"x": 1160, "y": 29352},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_95",
+      "position": {"x": 1160, "y": 29592},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_96",
+      "position": {"x": 1160, "y": 29880},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_97",
+      "position": {"x": 1160, "y": 30168},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_98",
+      "position": {"x": 1160, "y": 30504},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_99",
+      "position": {"x": 1160, "y": 30852},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_100",
+      "position": {"x": 1160, "y": 31188},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_101",
+      "position": {"x": 1160, "y": 31524},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_102",
+      "position": {"x": 1160, "y": 31764},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_103",
+      "position": {"x": 1160, "y": 32004},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_104",
+      "position": {"x": 1160, "y": 32244},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_105",
+      "position": {"x": 1160, "y": 32484},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_106",
+      "position": {"x": 1160, "y": 32808},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_107",
+      "position": {"x": 1160, "y": 33096},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_108",
+      "position": {"x": 1160, "y": 33474},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_109",
+      "position": {"x": 1160, "y": 33780},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_110",
+      "position": {"x": 1160, "y": 34020},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_111",
+      "position": {"x": 1160, "y": 34260},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_112",
+      "position": {"x": 1160, "y": 34500},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_113",
+      "position": {"x": 1160, "y": 34736},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_114",
+      "position": {"x": 1160, "y": 35006},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_115",
+      "position": {"x": 1160, "y": 35270},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_116",
+      "position": {"x": 1160, "y": 35612},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_117",
+      "position": {"x": 1160, "y": 35918},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_118",
+      "position": {"x": 1160, "y": 36296},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_119",
+      "position": {"x": 1160, "y": 36638},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_120",
+      "position": {"x": 1160, "y": 36980},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_121",
+      "position": {"x": 1160, "y": 37220},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_122",
+      "position": {"x": 1160, "y": 37484},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_123",
+      "position": {"x": 1160, "y": 37844},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_124",
+      "position": {"x": 1160, "y": 38108},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_125",
+      "position": {"x": 1160, "y": 38408},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_126",
+      "position": {"x": 1160, "y": 38648},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_127",
+      "position": {"x": 1160, "y": 38888},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_128",
+      "position": {"x": 1160, "y": 39124},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_129",
+      "position": {"x": 1160, "y": 39364},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_130",
+      "position": {"x": 1160, "y": 39604},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_131",
+      "position": {"x": 1160, "y": 39988},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_132",
+      "position": {"x": 1160, "y": 40252},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_133",
+      "position": {"x": 1160, "y": 40492},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_134",
+      "position": {"x": 1160, "y": 40756},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_135",
+      "position": {"x": 1160, "y": 40996},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_136",
+      "position": {"x": 1160, "y": 41284},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_137",
+      "position": {"x": 1160, "y": 41524},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_138",
+      "position": {"x": 1160, "y": 41761},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_139",
+      "position": {"x": 1160, "y": 42025},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CollapseContainer.ProductDetails.Click_140",
+      "position": {"x": 1160, "y": 42289},
+      "type": "button",
+      "href": "",
+      "text": "Product details",
+      "context": "BODY > collapsecontainer"
+    },
+    {
+      "analytical_name": "BODY.CmpButton.ScrollToTopOfPage.Click",
+      "position": {"x": 1128, "y": 43438},
+      "type": "button",
+      "href": "",
+      "text": "Scroll to top of page",
+      "context": "BODY > cmpbutton"
+    },
+    {
+      "analytical_name": "BODY.WhoWeAre.SkipToMainContent.Navigate",
+      "position": {"x": 55, "y": 0},
+      "type": "link",
+      "href": "#maincontent",
+      "text": "Skip to main content",
+      "context": "BODY > Who We Are"
+    },
+    {
+      "analytical_name": "NAVIGATION.WhoWeAre.Interaction.Navigate",
+      "position": {"x": 55, "y": 34},
+      "type": "link",
+      "href": "/",
+      "text": "",
+      "context": "NAVIGATION"
+    },
+    {
+      "analytical_name": "NAVIGATION.CmpBreadcrumbItemLink.Patients.Navigate",
+      "position": {"x": 240, "y": 504},
+      "type": "link",
+      "href": "/patients.html",
+      "text": "PATIENTS",
+      "context": "NAVIGATION > cmpbreadcrumbitemlink"
+    },
+    {
+      "analytical_name": "BODY.MyAbbVieAssist.PatientAssistanceMyAbbVieAssist.LearnMore.Navigate",
+      "position": {"x": 56, "y": 873},
+      "type": "link",
+      "href": "/patients/patient-support/patient-assistance.html",
+      "text": "PATIENT ASSISTANCE\nmyAbbVie Assist\nLEARN MORE ABOUT MYABBVIE ASSIST",
+      "context": "BODY > myAbbVie Assist"
+    },
+    {
+      "analytical_name": "BODY.CmpText.AbbvieMedInfo.Navigate",
+      "position": {"x": 777, "y": 1497},
+      "type": "link",
+      "href": "https://www.abbviemedinfo.com/",
+      "text": "www.abbviemedinfo.com",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.A.Navigate",
+      "position": {"x": 152, "y": 1810},
+      "type": "link",
+      "href": "#actigall",
+      "text": "A",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.B.Navigate",
+      "position": {"x": 172, "y": 1810},
+      "type": "link",
+      "href": "#bentyl",
+      "text": "B",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.C.Navigate",
+      "position": {"x": 192, "y": 1810},
+      "type": "link",
+      "href": "#canasa",
+      "text": "C",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.D.Navigate",
+      "position": {"x": 212, "y": 1810},
+      "type": "link",
+      "href": "#dalvance",
+      "text": "D",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.E.Navigate",
+      "position": {"x": 233, "y": 1810},
+      "type": "link",
+      "href": "#elahere",
+      "text": "E",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.F.Navigate",
+      "position": {"x": 251, "y": 1810},
+      "type": "link",
+      "href": "#fetzima",
+      "text": "F",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.G.Navigate",
+      "position": {"x": 270, "y": 1810},
+      "type": "link",
+      "href": "#gengraf_capsules",
+      "text": "G",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.H.Navigate",
+      "position": {"x": 290, "y": 1810},
+      "type": "link",
+      "href": "#humira",
+      "text": "H",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.I.Navigate",
+      "position": {"x": 312, "y": 1810},
+      "type": "link",
+      "href": "#imbruvica",
+      "text": "I",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.J.Navigate",
+      "position": {"x": 325, "y": 1810},
+      "type": "link",
+      "href": "#juvederm_ultra",
+      "text": "J",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.K.Navigate",
+      "position": {"x": 344, "y": 1810},
+      "type": "link",
+      "href": "#k-tab",
+      "text": "K",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.L.Navigate",
+      "position": {"x": 364, "y": 1810},
+      "type": "link",
+      "href": "#latisse",
+      "text": "L",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.M.Navigate",
+      "position": {"x": 382, "y": 1810},
+      "type": "link",
+      "href": "#mavyret",
+      "text": "M",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.N.Navigate",
+      "position": {"x": 406, "y": 1810},
+      "type": "link",
+      "href": "#namenda_xr",
+      "text": "N",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.O.Navigate",
+      "position": {"x": 427, "y": 1810},
+      "type": "link",
+      "href": "#ocuflox",
+      "text": "O",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.P.Navigate",
+      "position": {"x": 448, "y": 1810},
+      "type": "link",
+      "href": "#polytrim",
+      "text": "P",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.Q.Navigate",
+      "position": {"x": 468, "y": 1810},
+      "type": "link",
+      "href": "#qulipta",
+      "text": "Q",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.R.Navigate",
+      "position": {"x": 489, "y": 1810},
+      "type": "link",
+      "href": "#rapaflo",
+      "text": "R",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.S.Navigate",
+      "position": {"x": 509, "y": 1810},
+      "type": "link",
+      "href": "#saphris",
+      "text": "S",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.T.Navigate",
+      "position": {"x": 529, "y": 1810},
+      "type": "link",
+      "href": "#taytulla",
+      "text": "T",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.U.Navigate",
+      "position": {"x": 549, "y": 1810},
+      "type": "link",
+      "href": "#ubrelvy",
+      "text": "U",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.V.Navigate",
+      "position": {"x": 564, "y": 1810},
+      "type": "link",
+      "href": "#venclexta",
+      "text": "V",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.X.Navigate",
+      "position": {"x": 600, "y": 1810},
+      "type": "link",
+      "href": "#xen",
+      "text": "X",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpText.Z.Navigate",
+      "position": {"x": 627, "y": 1810},
+      "type": "link",
+      "href": "#zemplar_injection",
+      "text": "Z",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Actigall.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 2004},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/actigall_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Actonel.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 2244},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/actonel_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.AcularLs.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 2508},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/acular-ls_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Acular.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 2856},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/acular_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Acuvail.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 3168},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/acuvail_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.AerochamberPlusSm.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 3480},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/aerochamberplus-sm_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.AerochamberPlus.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 3876},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/aerochamberplus_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Alloderm.InstructionsOfUse.Download_1",
+      "position": {"x": 473, "y": 4248},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/alloderm_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Alloderm.InstructionsOfUse.Download_2",
+      "position": {"x": 473, "y": 4584},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/alloderm_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Alloderm.InstructionsOfUse.Download_3",
+      "position": {"x": 473, "y": 4884},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/alloderm_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Alocril.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 5148},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/alocril_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Alphagan.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 5460},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/alphagan_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Aquadeks.BriefSummaryOfProductInformation.Download",
+      "position": {"x": 473, "y": 5808},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/aquadeks_bspi.pdf",
+      "text": "Brief Summary of Product Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.ArmourThyroid.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 6168},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/armour_thyroid_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Artia.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 6468},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/artia_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Atelvia.FullPrescribingInformation.Download",
+      "position": {"x": 471, "y": 6732},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/atelvia_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ayage.FullPrescribingInformation.Download",
+      "position": {"x": 444, "y": 6996},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/avage_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Avycaz.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 7236},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/avycaz_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Bentyl.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 7500},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/bentyl_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Betagan.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 7764},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/betagan_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.BlephamideOintment.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 8076},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/blephamide-ointment_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.BlephamideSuspension.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 8436},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/blephamide-suspension_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Bleph10.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 8796},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/bleph-10_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Botox.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 9108},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/botox_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.BotoxCosmetic.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 9348},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/botox-cosmetic_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Bystolic.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 9624},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/bystolic_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Canasa.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 9864},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/canasa_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CarafateTablets.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 10128},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/carafate-tablets_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CarafateOralSuspension.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 10392},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/carafate-oral-suspension_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Celexa.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 10656},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/celexa_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Combigan.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 10920},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/combigan_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Condylox.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 11256},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/condylox_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CoolSculptingFullImportantSafetyInformation1.Download",
+      "position": {"x": 473, "y": 11532},
+      "type": "link",
+      "href": "https://www.coolsculpting.com/content/dam/coolsculpting/pdf/isi/CSC125713_v4_CoolSculpting_Full_Important_Safety_Information.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CoolSculptingFullImportantSafetyInformation2.Download",
+      "position": {"x": 473, "y": 11769},
+      "type": "link",
+      "href": "https://www.coolsculpting.com/content/dam/coolsculpting/pdf/isi/CSC146039-v3_CoolSculpting_Elite_Full_Important_Safety_Information.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Creon.FullPrescribingInformation.Download",
+      "position": {"x": 451, "y": 12006},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/creon_PI.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Crinone.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 12246},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/crinone_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CuiInjection.DirectionsForUse.Download",
+      "position": {"x": 473, "y": 12486},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/cui-injection_dfu.pdf",
+      "text": "Directions for Use Brand Remote Injection Port",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.CoolToneFullImportantSafetyInformationForConsumers.Download",
+      "position": {"x": 473, "y": 12722},
+      "type": "link",
+      "href": "https://www.coolsculpting.com/content/dam/coolsculpting/pdf/isi/CTN131700-v2_CoolTone_Full_Important_Safety_Information_for_Consumers.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Dalvance.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 12959},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/dalvance_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Depakote.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 13199},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/depakote.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Dep3.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 13463},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/dep3.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Dep2.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 13763},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/dep2.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Duopa.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 14099},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/duopa_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Durysta.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 14363},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/durysta_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Elahere.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 14627},
+      "type": "link",
+      "href": "https://elahere.com/pdf/prescribing-information.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Emblaveo.FullPrescribingInformation.Download_1",
+      "position": {"x": 473, "y": 14915},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/emblaveo_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Emblaveo.FullPrescribingInformation.Download_2",
+      "position": {"x": 473, "y": 15179},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/emblaveo_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Epkinly.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 15443},
+      "type": "link",
+      "href": "https://www.genmab-pi.com/prescribing-information/epkinly-pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Estrace.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 15707},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/estrace_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Fetzima.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 16031},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/fetzima_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.FmlForte.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 16271},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/fml-forte_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.FmlOintment.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 16595},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/fml-ointment_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.FmlSuspension.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 16883},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/fml-suspension_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.GengrafCap.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 17171},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/gengraf-cap.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.GengrafOral.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 17495},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/gengraf-oral.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Humira.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 470, "y": 17855},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/humira.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Imbruvica.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 18095},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/imbruvica_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Infed.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 18335},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/infed_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermUltra.DirectionsForUse.Download_1",
+      "position": {"x": 473, "y": 18599},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-ultra_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermUltraPlusXC.DirectionsForUse.Download_2",
+      "position": {"x": 473, "y": 18837},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-ultra-plus-xc_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermUltraXC.DirectionsForUse.Download_3",
+      "position": {"x": 473, "y": 19107},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-ultra-xc_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermVolbella.DirectionsForUse.Download_4",
+      "position": {"x": 473, "y": 19346},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-volbella_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermVollureXC.DirectionsForUse.Download_5",
+      "position": {"x": 473, "y": 19616},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-vollure-xc_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermVolumaXC.DirectionsForUse.Download_6",
+      "position": {"x": 473, "y": 19886},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-voluma-xc_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.JuvedermVoluxXC.DirectionsForUse.Download_7",
+      "position": {"x": 473, "y": 20156},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/juvederm-volux-xc_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ktab.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 20426},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/ktab.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Kaletratabpi.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 20690},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/kaletratabpi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.KellerFunnel.InstructionsForUse.Download",
+      "position": {"x": 473, "y": 20930},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/keller-funnel_ifu.pdf",
+      "text": "Instructions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Kybella.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 21200},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/kybella_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Latisse.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 21440},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/latisse_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Lexapro.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 21728},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lexapro_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Liletta.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 21992},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/liletta_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Linzess.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 22304},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/linzess_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.LoLoestrinFe.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 22544},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lo-loestrin-fe_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Lumigan.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 23000},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lumigan_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.LupronPediatric.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 23288},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lupronpediatric.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Lupron3Month1125mg.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 23648},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lupron3month11_25mg.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Lupronuro.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 24008},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/lupronuro_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Mavyret.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 24368},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/mavyret_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Monurol.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 24608},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/monurol_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NamendaXR.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 24872},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/namenda-xr_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Namenda.FullPrescribingInformation.Download_1",
+      "position": {"x": 473, "y": 25172},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/namenda_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Namenda.FullPrescribingInformation.Download_2",
+      "position": {"x": 473, "y": 25412},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/namenda_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrellePlus.DirectionsForUse.Download_1",
+      "position": {"x": 473, "y": 25700},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle-plus_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrelleSalineImplants.DirectionsForUse.Download_2",
+      "position": {"x": 473, "y": 26120},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle-salineimplants_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrelleInspiraSus.DirectionsForUse.Download_3",
+      "position": {"x": 473, "y": 26540},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle_inspira_sus_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrelleReSteriliizableSiliconeSizers.DirectionsForUse.Download_4",
+      "position": {"x": 473, "y": 26936},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle-re-steriliizable-silicone-sizers_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrelleSiliconeImplants.DirectionsForUse.Download_5",
+      "position": {"x": 473, "y": 27380},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle-siliconeimplants_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NatrelleSiliconeSizersBiocell.DirectionsForUse.Download_6",
+      "position": {"x": 473, "y": 27812},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/natrelle-silicone-sizers-biocell_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.NephroViteRx.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 28172},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/nephro-vite-rx_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Norvirtab.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 465, "y": 28496},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/norvirtab_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ocuflox.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 28736},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/ocuflox_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Oriahnn.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 29024},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/oriahnn_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Orilissa.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 29384},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/orilissa_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Oxytrol.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 29624},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/oxytrol_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ozurdex.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 29912},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/ozurdex_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Polytrim.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 30200},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/polytrim_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.PredForte.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 30536},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/pred-forte_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.PredGSuspension.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 30884},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/pred-g-suspension_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.PredG.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 31220},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/pred-g_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Qulipta.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 31556},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/qulipta_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Rapaflo.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 31796},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/rapaflo_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Rectiv.FullPrescribingInformation.Download",
+      "position": {"x": 457, "y": 32036},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/rectiv_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Refresheyedrops.ConsumerWebsite.Navigate",
+      "position": {"x": 473, "y": 32276},
+      "type": "link",
+      "href": "https://www.refresheyedrops.com",
+      "text": "Consumer Website",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.RestasisMultidose.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 32516},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/restasis-multidose_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Restasis.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 32840},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/restasis_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.RevolveEnvi600.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 33128},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/revolve-envi-600_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Revolve.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 33506},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/revolve_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Rinvoq.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 33812},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/rinvoq_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Saphris.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 34052},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/saphris_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Savella.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 34292},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/savella_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.SkinMedica.ConsumerWebsite.Navigate",
+      "position": {"x": 473, "y": 34532},
+      "type": "link",
+      "href": "https://www.skinmedica.com/",
+      "text": "Consumer Website",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Skinvive.DirectionsForUse.Download",
+      "position": {"x": 473, "y": 34768},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/content/dam/rxabbvie/pdf/skinvive_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Skyrizi.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 35038},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/skyrizi_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.StratticeBps.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 35302},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/strattice-bps_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Strattice.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 35644},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/strattice_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.StratticeThick.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 35950},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/strattice-thick_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.StratticeLap.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 36328},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/strattice-lap_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.StratticePerf.InstructionsOfUse.Download",
+      "position": {"x": 473, "y": 36670},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/strattice-perf_ifu.pdf",
+      "text": "Instructions of Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Survanta.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 37012},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/survanta_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Synthroid.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 37252},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/synthroid.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Taytulla.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 37516},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/taytulla_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Teflaro.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 37876},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/teflaro_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Thyrolar.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 38140},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/thyrolar_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Tricor.FullPrescribingInformation.Download",
+      "position": {"x": 461, "y": 38440},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/tricorpi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Trilipix.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 38680},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/trilipix_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.TruetearPro.ProviderInstructionsForUse.Download",
+      "position": {"x": 473, "y": 38920},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/truetear-pro_ifu.pdf",
+      "text": "Provider Instructions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ubrelvy.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 39156},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/ubrelvy_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Ultanepi.FullPrescribingInformation.Download",
+      "position": {"x": 459, "y": 39396},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/ultanepi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Urso.FullPrescribingInformation.Download",
+      "position": {"x": 461, "y": 39636},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/urso_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Venclexta.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 40020},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/venclexta.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Viberzi.FullPrescribingInformation.Download",
+      "position": {"x": 471, "y": 40284},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/viberzi_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Viibryd.FullPrescribingInformationIncludingBoxedWarning.Download",
+      "position": {"x": 473, "y": 40524},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/viibryd_pi.pdf",
+      "text": "Full Prescribing Information, including Boxed Warning",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Vraylar.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 40788},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/vraylar_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Vuity.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 41028},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/vuity_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Vyalev.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 41316},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/vyalev_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Xen.DirectionsForUse.Download",
+      "position": {"x": 431, "y": 41556},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/xen_dfu.pdf",
+      "text": "Directions for Use",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.ZemplarCa.FullPrescribingInformation.Download_1",
+      "position": {"x": 473, "y": 41793},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/Zemplarcappi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.ZemplarIvpi.FullPrescribingInformation.Download_2",
+      "position": {"x": 473, "y": 42057},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/zemplarivpi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.DescriptionContainer.Zymaxid.FullPrescribingInformation.Download",
+      "position": {"x": 473, "y": 42321},
+      "type": "link",
+      "href": "https://www.rxabbvie.com/pdf/zymaxid_pi.pdf",
+      "text": "Full Prescribing Information",
+      "context": "BODY > descriptioncontainer"
+    },
+    {
+      "analytical_name": "BODY.CmpButton.AccessMSDSOnline.Navigate",
+      "position": {"x": 209, "y": 43084},
+      "type": "link",
+      "href": "https://msdsmanagement.msdsonline.com/a4c88c26-b80e-4e0c-8326-59699b617f5e/ebinder/?nas=True",
+      "text": "Access MSDS online",
+      "context": "BODY > cmpbutton"
+    },
+    {
+      "analytical_name": "BODY.CmpText.ExclusiveSourcingAgreement.Navigate",
+      "position": {"x": 324, "y": 43355},
+      "type": "link",
+      "href": "/content/dam/abbvie-com2/pdfs/ESA.pdf",
+      "text": "Exclusive Sourcing Agreement",
+      "context": "BODY > cmptext"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.WhoWeAre.Navigate",
+      "position": {"x": 253, "y": 43563},
+      "type": "link",
+      "href": "https://www.abbvie.com/who-we-are.html",
+      "text": "Who We Are",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Science.Navigate",
+      "position": {"x": 253, "y": 43627},
+      "type": "link",
+      "href": "https://www.abbvie.com/science.html",
+      "text": "Science",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Patients.Navigate",
+      "position": {"x": 253, "y": 43691},
+      "type": "link",
+      "href": "https://www.abbvie.com/patients.html",
+      "text": "Patients",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.JoinUs.Navigate",
+      "position": {"x": 253, "y": 43755},
+      "type": "link",
+      "href": "https://www.abbvie.com/join-us.html",
+      "text": "Join Us",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Sustainability.Navigate",
+      "position": {"x": 253, "y": 43819},
+      "type": "link",
+      "href": "https://www.abbvie.com/sustainability.html",
+      "text": "Sustainability",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Pipeline.Navigate",
+      "position": {"x": 650, "y": 43603},
+      "type": "link",
+      "href": "https://www.abbvie.com/science/pipeline.html",
+      "text": "Pipeline",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Products.Navigate",
+      "position": {"x": 650, "y": 43643},
+      "type": "link",
+      "href": "https://www.abbvie.com/patients/products.html",
+      "text": "Products",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.PartnerWithUs.Navigate",
+      "position": {"x": 650, "y": 43683},
+      "type": "link",
+      "href": "https://www.abbvie.com/science/partner-with-us.html",
+      "text": "Partner with Us",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.PatientSupport.Navigate",
+      "position": {"x": 650, "y": 43723},
+      "type": "link",
+      "href": "https://www.abbvie.com/patients/patient-support.html",
+      "text": "Patient Support",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.NewsCenter.Navigate",
+      "position": {"x": 848, "y": 43602},
+      "type": "link",
+      "href": "https://news.abbvie.com/",
+      "text": "News Center",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.Investors.Navigate",
+      "position": {"x": 848, "y": 43642},
+      "type": "link",
+      "href": "https://investors.abbvie.com/",
+      "text": "Investors",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.ContractManufacturing.Navigate",
+      "position": {"x": 848, "y": 43682},
+      "type": "link",
+      "href": "https://www.abbviecontractmfg.com/",
+      "text": "Contract Manufacturing",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.MedicalInformation.Navigate",
+      "position": {"x": 848, "y": 43722},
+      "type": "link",
+      "href": "https://www.abbviemedinfo.com/",
+      "text": "Medical Information",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.ContactUs.Navigate",
+      "position": {"x": 55, "y": 44073},
+      "type": "link",
+      "href": "https://www.abbvie.com/contact-center.html",
+      "text": "CONTACT US",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.AccessibilityStatement.Navigate",
+      "position": {"x": 151, "y": 44073},
+      "type": "link",
+      "href": "https://www.abbvie.com/accessibility-statement.html",
+      "text": "ACCESSIBILITY STATEMENT",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.SiteMap.Navigate",
+      "position": {"x": 335, "y": 44073},
+      "type": "link",
+      "href": "https://www.abbvie.com/site-map.html",
+      "text": "SITE MAP",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.TermsOfUse.Navigate",
+      "position": {"x": 412, "y": 44073},
+      "type": "link",
+      "href": "https://www.abbvie.com/terms-of-use.html",
+      "text": "TERMS OF USE",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.PrivacyNotice.Navigate",
+      "position": {"x": 520, "y": 44073},
+      "type": "link",
+      "href": "https://privacy.abbvie/privacy-policies/us-privacy-policy.html",
+      "text": "PRIVACY NOTICE",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.ConsumerHealthDataPrivacyNotice.Navigate",
+      "position": {"x": 639, "y": 44073},
+      "type": "link",
+      "href": "https://abbv.ie/PrivacyConsumerHealth",
+      "text": "CONSUMER HEALTH DATA PRIVACY NOTICE",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.CookieSettings.Navigate",
+      "position": {"x": 915, "y": 44073},
+      "type": "link",
+      "href": "#",
+      "text": "COOKIE SETTINGS",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItemLink.YourPrivacyChoices.Navigate",
+      "position": {"x": 55, "y": 44123},
+      "type": "link",
+      "href": "https://abbviemetadata.my.site.com/AbbvieDSRM",
+      "text": "YOUR PRIVACY CHOICES",
+      "context": "BODY > cmplistitemlink"
+    },
+    {
+      "analytical_name": "BODY.CmpListItem.YourPrivacyChoices.Navigate",
+      "position": {"x": 202, "y": 44134},
+      "type": "link",
+      "href": "",
+      "text": "Your Privacy Choices",
+      "context": "BODY > cmplistitem"
+    }
+  ]
+}
